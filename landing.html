@@ -1,0 +1,909 @@
+<!doctype html>
+
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>
+      Echo Spark - Dân chủ hóa tri thức chuyên gia trong giáo dục đặc biệt
+    </title>
+    <!-- Google Fonts: Inter & Poppins -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Poppins:wght@600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1FA6A6", // Teal
+              secondary: "#1E2A38", // Navy
+              accent: "#F3FBFB",
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              heading: ["Poppins", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style data-purpose="custom-animations">
+      @keyframes float {
+        0% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+        100% {
+          transform: translateY(0px);
+        }
+      }
+      .float-animation {
+        animation: float 3s ease-in-out infinite;
+      }
+
+      .tab-active {
+        border-bottom: 3px solid #1fa6a6;
+        color: #1fa6a6;
+      }
+    </style>
+  </head>
+  <body class="font-sans text-slate-800 bg-white">
+    <!-- BEGIN: MainHeader -->
+    <header
+      class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100"
+    >
+      <nav
+        class="container mx-auto px-4 py-3 flex items-center justify-between"
+      >
+        <div class="flex items-center">
+          <a href="#" class="block h-12 w-44 overflow-hidden">
+            <img
+              src="./logo.png"
+              alt="Echo Spark"
+              class="h-full w-full object-contain object-left scale-[2.6] origin-left"
+            />
+          </a>
+        </div>
+        <div
+          class="hidden md:flex items-center gap-8 font-medium text-secondary"
+        >
+          <a class="hover:text-primary transition-colors" href="#solutions"
+            >Giải pháp</a
+          >
+          <a class="hover:text-primary transition-colors" href="#why-us"
+            >Tại sao chọn Echo?</a
+          >
+          <a class="hover:text-primary transition-colors" href="#pricing"
+            >Bảng giá</a
+          >
+          <a class="hover:text-primary transition-colors" href="#advisors"
+            >Cố vấn</a
+          >
+        </div>
+        <div class="flex items-center gap-4">
+          <button
+            class="hidden sm:block text-secondary font-semibold hover:text-primary transition-colors"
+          >
+            Đăng nhập
+          </button>
+          <button
+            class="bg-primary text-white px-6 py-2 rounded-full font-bold hover:bg-opacity-90 transition-all shadow-lg shadow-primary/20"
+          >
+            Dùng thử miễn phí
+          </button>
+        </div>
+      </nav>
+    </header>
+    <!-- END: MainHeader -->
+    <main>
+      <!-- BEGIN: HeroSection -->
+      <section
+        class="relative overflow-hidden pt-16 pb-24 lg:pt-24 lg:pb-32 bg-accent"
+      >
+        <div
+          class="container mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center"
+        >
+          <div data-purpose="hero-content">
+            <h1
+              class="font-heading text-4xl lg:text-6xl font-bold text-secondary leading-tight mb-6"
+            >
+              Dân chủ hóa tri thức chuyên gia trong
+              <span class="text-primary">giáo dục đặc biệt</span>
+            </h1>
+            <p class="text-lg text-gray-600 mb-8 leading-relaxed max-w-xl">
+              Hệ sinh thái EdTech dựa trên tâm lý học lâm sàng, đồng hành cùng
+              phụ huynh và giáo viên kiến tạo môi trường can thiệp toàn diện cho
+              trẻ.
+            </p>
+            <div class="flex flex-wrap gap-4">
+              <button
+                class="bg-primary text-white px-8 py-4 rounded-xl font-bold text-lg hover:scale-105 transition-transform shadow-xl shadow-primary/30"
+              >
+                Dùng thử miễn phí
+              </button>
+              <button
+                class="bg-white border-2 border-secondary text-secondary px-8 py-4 rounded-xl font-bold text-lg hover:bg-secondary hover:text-white transition-all"
+              >
+                Nhận tư vấn lộ trình
+              </button>
+            </div>
+            <div class="mt-8 flex items-center gap-4">
+              <div class="flex -space-x-3">
+                <img
+                  alt="User"
+                  class="w-10 h-10 rounded-full border-2 border-white bg-gray-200"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1dsXKt2TpHoT43QCtggaD299m9YyV-BoBc-jkywSo7XEu4JNADNiAiIHZy2TxOvoRmZCxZ2J8YXdSvsRt4FLNQVj7zAZ0WYoOAoUl3hnejhBtaHOvUa-0mGsDDO3LfXxwpJYXCA2uOas8k-GE8YKUNOaFs9v5TZyTZGGGFxD7DNb8lsBEFFYvQxjM5CmvLRqA0a3kz9AysfQZiV4dFggNUL69TOE2WM2lBACyfjt6joO-uNuJ4e6Dxa-xdol8uYZcXRcqAlMUlT4"
+                />
+                <img
+                  alt="User"
+                  class="w-10 h-10 rounded-full border-2 border-white bg-gray-200"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGN1e9XcfXySMU_dgn5-tueS0O2fk4WTjVIftpSKggookyeNxko4-xJhLG4Abtb5v4UGaWILShf1K5GKbDWdEUglTdwtgsBXFMgmYh8kGR49Yxj79ktVcmrEWOcuVaG8gf3m0MsYnEu3aI0vLwsi01giwZM78InQxtlYT1Opw-Z9eT3DFC2wTq-A5-nh3g-cz7hQ4qukdAkzdp04Vr0kWgpNmnQu3elMhIR1Xe5uxkduY3NocdGUYNg8tG4Ep1dVU3v9K0L-thxM8"
+                />
+                <img
+                  alt="User"
+                  class="w-10 h-10 rounded-full border-2 border-white bg-gray-200"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMS1khGXpQzM7okVthJ15Kq3PMpFn6b-PYz2gJw1uCGrT_s4AHSekwmo9oBqkj-CvMi-EFQH-J6HxrhUqKfyUKDa_xXwy2B3jSC_QHDhxd5yJkgtdGvGRYta-u2bGlA64YTcXVsen0I8XvMpCxLrIg--l0AHOSJwMsJp-ysJ-1aVr7ZYl8XQno2hxAopX3Lc-awu0DCi3DnfGvyJgNGolw-BWyCWMJJj8zd4zIenD6f28BV8ufJ5z6XQQMRg3XC56sga5uwhKmixU"
+                />
+              </div>
+              <p class="text-sm font-medium text-gray-500">
+                Hơn 2,000+ gia đình đã tin dùng
+              </p>
+            </div>
+          </div>
+          <div class="relative" data-purpose="hero-illustration">
+            <div class="relative z-10 rounded-3xl overflow-hidden shadow-2xl">
+              <img
+                alt="Mẹ con tương tác"
+                class="w-full h-auto"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQqxicPB_TaJ7vkojhUSRBihxLBVzGtZtiVYEHD7RLLW7XOmkq_N08A_3C2qxMRhlIsfIbdr7GW-TGV0O2S9D3-skgS1IJMJ6Cm3qlbyDRzYKuWzD2Mbv0GJlglP_SRfB_VUaVWZO5n5xuSORKNfcTb-_na2ufUboR9_O0Z2Mv_lOVrtwuelHnxqgH0ZMCStymglTNoR3aIb6yIMpysb-TmN7iKxMlXHWutUYJl8Pm2-y61ccO52kLtD0l-oY97KcnMIgXIBlFjAE"
+              />
+            </div>
+            <!-- Floating Stats Card -->
+            <div
+              class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl z-20 border border-gray-100 float-animation"
+            >
+              <div class="flex items-center gap-3">
+                <div class="p-3 bg-green-100 rounded-lg">
+                  <svg
+                    class="w-6 h-6 text-green-600"
+                    fill="none"
+                    stroke="currentColor"
+                    viewbox="0 0 24 24"
+                  >
+                    <path
+                      d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                    ></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-500 font-medium">
+                    Hành vi tích cực
+                  </p>
+                  <p class="text-2xl font-bold text-secondary">+24%</p>
+                </div>
+              </div>
+              <div
+                class="mt-3 w-full bg-gray-100 h-2 rounded-full overflow-hidden"
+              >
+                <div class="bg-primary h-full w-[74%]"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- END: HeroSection -->
+      <!-- BEGIN: PainPoints -->
+      <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+          <div class="max-w-3xl mx-auto text-center mb-16">
+            <h2
+              class="font-heading text-3xl lg:text-4xl font-bold text-secondary mb-4"
+            >
+              Can thiệp sớm không chỉ dừng lại ở cửa lớp
+            </h2>
+            <p class="text-gray-600 text-lg">
+              Chúng tôi hiểu những khó khăn vô hình mà gia đình và giáo viên
+              đang đối mặt hàng ngày.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-3 gap-8">
+            <div
+              class="p-8 bg-accent rounded-3xl border border-gray-100 hover:shadow-lg transition-shadow"
+            >
+              <div
+                class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-6 shadow-sm"
+              >
+                <span class="text-3xl">⏳</span>
+              </div>
+              <h3 class="text-xl font-bold text-secondary mb-3">
+                Khoảng trống 22 giờ
+              </h3>
+              <p class="text-gray-600 leading-relaxed">
+                Trẻ chỉ có 1-2 giờ tại trung tâm, nhưng 22 giờ còn lại ở nhà mới
+                là thời gian vàng để hình thành thói quen.
+              </p>
+            </div>
+            <div
+              class="p-8 bg-accent rounded-3xl border border-gray-100 hover:shadow-lg transition-shadow"
+            >
+              <div
+                class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-6 shadow-sm"
+              >
+                <span class="text-3xl">🧩</span>
+              </div>
+              <h3 class="text-xl font-bold text-secondary mb-3">
+                Thiếu kỹ năng chuyên môn
+              </h3>
+              <p class="text-gray-600 leading-relaxed">
+                Phụ huynh lúng túng khi xử lý các hành vi bùng nổ hoặc không
+                biết cách chơi cùng con theo đúng mục tiêu giáo dục.
+              </p>
+            </div>
+            <div
+              class="p-8 bg-accent rounded-3xl border border-gray-100 hover:shadow-lg transition-shadow"
+            >
+              <div
+                class="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-6 shadow-sm"
+              >
+                <span class="text-3xl">📚</span>
+              </div>
+              <h3 class="text-xl font-bold text-secondary mb-3">
+                Quá tải sổ sách
+              </h3>
+              <p class="text-gray-600 leading-relaxed">
+                Giáo viên mất quá nhiều thời gian cho báo cáo định kỳ và IEP thủ
+                công, làm giảm thời gian trực tiếp bên trẻ.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- END: PainPoints -->
+      <!-- BEGIN: SolutionsTabs -->
+      <section class="py-20 bg-secondary text-white" id="solutions">
+        <div class="container mx-auto px-4">
+          <div class="text-center mb-12">
+            <h2 class="font-heading text-3xl lg:text-4xl font-bold mb-4">
+              Hệ sinh thái Giải pháp Echo Spark
+            </h2>
+            <p class="text-gray-400">
+              Công nghệ vị nhân sinh, kết nối mọi điểm chạm trong hành trình
+              phát triển của trẻ.
+            </p>
+          </div>
+          <div class="max-w-5xl mx-auto" data-purpose="tabs-container">
+            <!-- Tab Navigation -->
+            <div
+              class="flex justify-center mb-12 space-x-8 border-b border-gray-700"
+            >
+              <button
+                class="pb-4 px-6 font-bold text-lg transition-all tab-active"
+                id="tab-btn-family"
+                onclick="switchTab('family')"
+              >
+                Echo Family (Cho gia đình)
+              </button>
+              <button
+                class="pb-4 px-6 font-bold text-lg text-gray-500 transition-all"
+                id="tab-btn-pro"
+                onclick="switchTab('pro')"
+              >
+                Echo Pro (Cho chuyên gia)
+              </button>
+            </div>
+            <!-- Tab Content: Family -->
+            <div
+              class="grid md:grid-cols-2 gap-12 items-center"
+              id="content-family"
+            >
+              <div class="space-y-6">
+                <div
+                  class="flex gap-4 p-4 rounded-2xl bg-white/5 border border-white/10"
+                >
+                  <div class="text-primary text-2xl font-bold">01.</div>
+                  <div>
+                    <h4 class="font-bold text-xl mb-1">AI Mentor 24/7</h4>
+                    <p class="text-gray-400 text-sm">
+                      Hỏi đáp tức thì về kỹ thuật can thiệp hành vi dựa trên cơ
+                      sở khoa học.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex gap-4 p-4 rounded-2xl bg-white/5 border border-white/10"
+                >
+                  <div class="text-primary text-2xl font-bold">02.</div>
+                  <div>
+                    <h4 class="font-bold text-xl mb-1">Lộ trình Home-based</h4>
+                    <p class="text-gray-400 text-sm">
+                      Kế hoạch can thiệp tại nhà cá nhân hóa theo từng thế mạnh
+                      của trẻ.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex gap-4 p-4 rounded-2xl bg-white/5 border border-white/10"
+                >
+                  <div class="text-primary text-2xl font-bold">03.</div>
+                  <div>
+                    <h4 class="font-bold text-xl mb-1">Nhật ký điện tử</h4>
+                    <p class="text-gray-400 text-sm">
+                      Ghi chép tiến độ hàng ngày, tự động hóa biểu đồ theo dõi
+                      hành vi.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-gray-800 rounded-3xl p-4 border border-white/10">
+                <img
+                  alt="Family App UI"
+                  class="rounded-2xl shadow-2xl"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQxjiFv6CHUPWMXD8UOftK-mGEjkCzmWKQJ4yezejKXsee-Y7FuNy9MnYX2zHcbj3ExXtXsZM0t52EFcj5vqAKCHge468fq1flAzXgMcc7fEAg3oyeR9E3prwNIOI6weH0UlIFSjl0HegEADefUXfWAhyM8nMa7Tv-fvyRbWjOxF3XQrMQ-zQnB-iWQ41ZgSU2I3KK0n28MmuXuPw2y_LAt4SUIbQf2O6xgpYG5UlfKKnpfOF90b_SwuFi186pD78Oee2bB-iTUQY"
+                />
+              </div>
+            </div>
+            <!-- Tab Content: Pro (Hidden by default) -->
+            <div
+              class="hidden grid md:grid-cols-2 gap-12 items-center"
+              id="content-pro"
+            >
+              <div class="bg-gray-800 rounded-3xl p-4 border border-white/10">
+                <img
+                  alt="Pro Dashboard UI"
+                  class="rounded-2xl shadow-2xl"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBATume7jUx8j787XgzNTpcTToJBS9P1_hFB29bE9SsJEuQDj8pI6ZTYz70Bm3D6iGq-Lj4tz7YtaYfbUGmjvdjkj0liQLWrxvzNqpJJ12WNGg43qJ79_gNBk--kpoQf6voq94bUTF-VCYMnwR3L42vh5zLDhIuMxYfAkBHTuU1BKFPaosPtBw0N1Ts2CJ9E5yeXXvVAp31NhboMkL8ivLE1ZWxGkj5zIbxIMbu6W_KVPbUIL2ABb3_CJEUy8JbSleC_fjXVx1zXu0"
+                />
+              </div>
+              <div class="space-y-6">
+                <div
+                  class="flex gap-4 p-4 rounded-2xl bg-white/5 border border-white/10"
+                >
+                  <div class="text-primary text-2xl font-bold">01.</div>
+                  <div>
+                    <h4 class="font-bold text-xl mb-1">AI Report Writer</h4>
+                    <p class="text-gray-400 text-sm">
+                      Tự động tổng hợp dữ liệu thành báo cáo chuyên môn chỉ
+                      trong 1 phút.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex gap-4 p-4 rounded-2xl bg-white/5 border border-white/10"
+                >
+                  <div class="text-primary text-2xl font-bold">02.</div>
+                  <div>
+                    <h4 class="font-bold text-xl mb-1">IEP Generator</h4>
+                    <p class="text-gray-400 text-sm">
+                      Đề xuất mục tiêu giáo dục cá nhân hóa thông minh dựa trên
+                      đánh giá đầu vào.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="flex gap-4 p-4 rounded-2xl bg-white/5 border border-white/10"
+                >
+                  <div class="text-primary text-2xl font-bold">03.</div>
+                  <div>
+                    <h4 class="font-bold text-xl mb-1">Dashboard quản lý</h4>
+                    <p class="text-gray-400 text-sm">
+                      Quản lý đa học sinh, theo dõi hiệu quả giảng dạy của toàn
+                      bộ nhân sự.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- END: SolutionsTabs -->
+      <!-- BEGIN: WhyChooseUs -->
+      <section class="py-24 bg-white" id="why-us">
+        <div class="container mx-auto px-4">
+          <div class="text-center mb-16">
+            <h2
+              class="font-heading text-3xl lg:text-4xl font-bold text-secondary"
+            >
+              Tại sao chọn Echo Spark?
+            </h2>
+          </div>
+          <div class="grid md:grid-cols-3 gap-12">
+            <div class="text-center">
+              <div class="inline-block p-4 bg-accent rounded-full mb-6">
+                <svg
+                  class="w-10 h-10 text-primary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewbox="0 0 24 24"
+                >
+                  <path
+                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  ></path>
+                </svg>
+              </div>
+              <h4 class="text-xl font-bold text-secondary mb-3">
+                Bảo chứng học thuật
+              </h4>
+              <p class="text-gray-600">
+                Phát triển dựa trên khung chương trình chuẩn từ ĐH Sư phạm Hà
+                Nội và các công trình khoa học tâm lý lâm sàng.
+              </p>
+            </div>
+            <div class="text-center">
+              <div class="inline-block p-4 bg-accent rounded-full mb-6">
+                <svg
+                  class="w-10 h-10 text-primary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewbox="0 0 24 24"
+                >
+                  <path
+                    d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  ></path>
+                </svg>
+              </div>
+              <h4 class="text-xl font-bold text-secondary mb-3">
+                Công nghệ nhân văn
+              </h4>
+              <p class="text-gray-600">
+                AI không thay thế con người, mà là công cụ để giải phóng sức lao
+                động, giúp thầy cô và cha mẹ thấu cảm trẻ hơn.
+              </p>
+            </div>
+            <div class="text-center">
+              <div class="inline-block p-4 bg-accent rounded-full mb-6">
+                <svg
+                  class="w-10 h-10 text-primary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewbox="0 0 24 24"
+                >
+                  <path
+                    d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  ></path>
+                </svg>
+              </div>
+              <h4 class="text-xl font-bold text-secondary mb-3">
+                Cộng đồng Echo
+              </h4>
+              <p class="text-gray-600">
+                Nơi kết nối hàng ngàn gia đình cùng hoàn cảnh, chia sẻ kinh
+                nghiệm và tiếp sức cho hành trình can thiệp bền bỉ.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- END: WhyChooseUs -->
+      <!-- BEGIN: PricingSection -->
+      <section class="py-24 bg-accent" id="pricing">
+        <div class="container mx-auto px-4">
+          <div class="text-center mb-16">
+            <h2
+              class="font-heading text-3xl lg:text-4xl font-bold text-secondary mb-4"
+            >
+              Lựa chọn gói đồng hành
+            </h2>
+            <p class="text-gray-600">
+              Mọi đứa trẻ đều xứng đáng có cơ hội phát triển tốt nhất.
+            </p>
+          </div>
+          <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <!-- Free Plan -->
+            <div
+              class="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm flex flex-col"
+            >
+              <h3 class="text-xl font-bold text-secondary mb-2">
+                Gói Thấu Hiểu
+              </h3>
+              <p class="text-gray-500 text-sm mb-6">
+                Khởi đầu hành trình thấu hiểu con.
+              </p>
+              <div class="text-4xl font-bold text-secondary mb-8">
+                0đ <span class="text-lg font-normal text-gray-400">/tháng</span>
+              </div>
+              <ul class="space-y-4 mb-8 flex-grow">
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="w-5 h-5 text-green-500"
+                    fill="currentColor"
+                    viewbox="0 0 20 20"
+                  >
+                    <path
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                    ></path>
+                  </svg>
+                  Nhật ký cơ bản
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="w-5 h-5 text-green-500"
+                    fill="currentColor"
+                    viewbox="0 0 20 20"
+                  >
+                    <path
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                    ></path>
+                  </svg>
+                  Kho tri thức cộng đồng
+                </li>
+                <li class="flex items-center gap-2 text-gray-400">
+                  <svg class="w-5 h-5" fill="currentColor" viewbox="0 0 20 20">
+                    <path
+                      d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z"
+                    ></path>
+                  </svg>
+                  AI Mentor cao cấp
+                </li>
+              </ul>
+              <button
+                class="w-full py-3 rounded-xl border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all"
+              >
+                Bắt đầu ngay
+              </button>
+            </div>
+            <!-- Standard Plan -->
+            <div
+              class="bg-white p-8 rounded-3xl border-2 border-primary shadow-xl relative transform lg:-translate-y-4 flex flex-col"
+            >
+              <div
+                class="absolute top-0 right-8 -translate-y-1/2 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider"
+              >
+                Phổ biến nhất
+              </div>
+              <h3 class="text-xl font-bold text-secondary mb-2">Gói Kết Nối</h3>
+              <p class="text-gray-500 text-sm mb-6">
+                Tăng tốc hiệu quả can thiệp.
+              </p>
+              <div class="text-4xl font-bold text-secondary mb-1">
+                99k - 199k
+              </div>
+              <div class="text-gray-400 text-sm mb-8">
+                tùy theo nhu cầu sử dụng
+              </div>
+              <ul class="space-y-4 mb-8 flex-grow">
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="w-5 h-5 text-green-500"
+                    fill="currentColor"
+                    viewbox="0 0 20 20"
+                  >
+                    <path
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                    ></path>
+                  </svg>
+                  AI Mentor 24/7 không giới hạn
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="w-5 h-5 text-green-500"
+                    fill="currentColor"
+                    viewbox="0 0 20 20"
+                  >
+                    <path
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                    ></path>
+                  </svg>
+                  Lộ trình Home-based cá nhân
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="w-5 h-5 text-green-500"
+                    fill="currentColor"
+                    viewbox="0 0 20 20"
+                  >
+                    <path
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                    ></path>
+                  </svg>
+                  Biểu đồ tiến độ chuyên sâu
+                </li>
+              </ul>
+              <button
+                class="w-full py-4 rounded-xl bg-primary text-white font-bold hover:bg-opacity-90 transition-all shadow-lg shadow-primary/30"
+              >
+                Chọn Gói Kết Nối
+              </button>
+            </div>
+            <!-- Enterprise/Pro Plan -->
+            <div
+              class="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm flex flex-col"
+            >
+              <h3 class="text-xl font-bold text-secondary mb-2">
+                Gói Trợ Lý Số
+              </h3>
+              <p class="text-gray-500 text-sm mb-6">
+                Dành cho Giáo viên &amp; Trung tâm.
+              </p>
+              <div class="text-4xl font-bold text-secondary mb-8">Liên hệ</div>
+              <ul class="space-y-4 mb-8 flex-grow">
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="w-5 h-5 text-green-500"
+                    fill="currentColor"
+                    viewbox="0 0 20 20"
+                  >
+                    <path
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                    ></path>
+                  </svg>
+                  AI Report Writer
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="w-5 h-5 text-green-500"
+                    fill="currentColor"
+                    viewbox="0 0 20 20"
+                  >
+                    <path
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                    ></path>
+                  </svg>
+                  IEP Generator thông minh
+                </li>
+                <li class="flex items-center gap-2">
+                  <svg
+                    class="w-5 h-5 text-green-500"
+                    fill="currentColor"
+                    viewbox="0 0 20 20"
+                  >
+                    <path
+                      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
+                    ></path>
+                  </svg>
+                  Dashboard Quản trị
+                </li>
+              </ul>
+              <button
+                class="w-full py-3 rounded-xl border-2 border-secondary text-secondary font-bold hover:bg-secondary hover:text-white transition-all"
+              >
+                Nhận báo giá
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- END: PricingSection -->
+      <!-- BEGIN: AdvisorsESG -->
+      <section class="py-24 bg-white" id="advisors">
+        <div class="container mx-auto px-4">
+          <div class="grid lg:grid-cols-2 gap-20 items-center">
+            <div>
+              <h2 class="font-heading text-3xl font-bold text-secondary mb-6">
+                Bảo chứng từ Hội đồng cố vấn
+              </h2>
+              <div class="space-y-8">
+                <div class="flex gap-6 items-start">
+                  <img
+                    alt="Advisor"
+                    class="w-20 h-20 rounded-full object-cover grayscale"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAu9f6QSqiA8Ryhz8jp7IYKqf1exjgsxrrIXyRNy4ISR0nP2F4FZMh0pF_tF29A7-UdUeJZuzICGbsdqnZLKKyo72rAyj4zcKwnC_z9batAXioYV3_mDjSU5PTjKuPQktrESDO7qVTSfZnoC5Qq3Np4L2X9MK36V8Do9-HK-Co-oUe1AGS8RbqgeLkLUcc2N7TPeJGfLaXMUfLy1FO0xpxDvyQ-gjIZ-EqdwevJtYgKvDHHvm9ZDptL4pwNmjTQiB6pLfhA6pei-Zo"
+                  />
+                  <div>
+                    <h5 class="font-bold text-lg">PGS. TS. Nguyễn Văn A</h5>
+                    <p class="text-primary text-sm font-medium mb-2">
+                      Chuyên gia Tâm lý lâm sàng trẻ em
+                    </p>
+                    <p class="text-gray-500 text-sm">
+                      Hơn 20 năm kinh nghiệm trong lĩnh vực can thiệp sớm và hỗ
+                      trợ trẻ đặc biệt.
+                    </p>
+                  </div>
+                </div>
+                <div class="flex gap-6 items-start">
+                  <img
+                    alt="Advisor"
+                    class="w-20 h-20 rounded-full object-cover grayscale"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuy6mkQuitXSAyJXm8yazY395KnBlUhELl2VaeiJlBsv9Xlu6BGImBTPl5bv3NS4q1vmUwKwOqG3EHFT9V1iQ_omxKibTYnboRcQ6GNXZEwzYedIL3KlVjMNoiaOPmRHBZj6_EdokOAtdckdUuSVGfPMrX27-Y_h7gKJMW5IUavKcTUh02V7u32msNeHSslVWjYBT29aFBTC0T-aJr6E08hgMUdbH_UQL95cskL7REeWlgCClqP8Ua0zo5IXddl-Uer-hojcAMiyo"
+                  />
+                  <div>
+                    <h5 class="font-bold text-lg">Tiến sĩ Trần Thị B</h5>
+                    <p class="text-primary text-sm font-medium mb-2">
+                      Cố vấn Giáo dục Đặc biệt - ĐH Sư phạm
+                    </p>
+                    <p class="text-gray-500 text-sm">
+                      Người tiên phong trong việc đưa công nghệ hỗ trợ vào môi
+                      trường sư phạm đặc biệt.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="bg-secondary p-10 rounded-3xl text-white">
+              <div class="mb-6">
+                <span
+                  class="bg-primary/20 text-primary border border-primary/30 text-xs font-bold px-3 py-1 rounded-full uppercase"
+                  >Tiêu chuẩn ESG</span
+                >
+              </div>
+              <h3 class="text-2xl font-bold mb-4">
+                Tác động xã hội &amp; Giá trị bền vững
+              </h3>
+              <p class="text-gray-400 mb-8 leading-relaxed">
+                Echo Spark cam kết trích 5% doanh thu vào quỹ "Vì nụ cười Echo"
+                để tài trợ các gói Trợ lý số cho những điểm trường tại vùng sâu
+                vùng xa, nơi trẻ em đặc biệt còn thiếu thốn cơ hội tiếp cận tri
+                thức chuyên gia.
+              </p>
+              <div class="grid grid-cols-2 gap-6 border-t border-white/10 pt-8">
+                <div>
+                  <div class="text-3xl font-bold text-primary mb-1">50+</div>
+                  <div class="text-sm text-gray-500">
+                    Trung tâm được tài trợ
+                  </div>
+                </div>
+                <div>
+                  <div class="text-3xl font-bold text-primary mb-1">10k+</div>
+                  <div class="text-sm text-gray-500">
+                    Giờ can thiệp miễn phí
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- END: AdvisorsESG -->
+      <!-- BEGIN: CTAFooter -->
+      <section class="py-20 bg-primary">
+        <div class="container mx-auto px-4 text-center">
+          <h2
+            class="font-heading text-3xl lg:text-4xl font-bold text-white mb-8"
+          >
+            Sẵn sàng để kiến tạo tương lai cho trẻ?
+          </h2>
+          <button
+            class="bg-white text-primary px-10 py-4 rounded-2xl font-bold text-xl hover:shadow-2xl transition-all hover:-translate-y-1"
+          >
+            Bắt đầu hành trình cùng Echo
+          </button>
+        </div>
+      </section>
+      <!-- END: CTAFooter -->
+    </main>
+    <!-- BEGIN: Footer -->
+    <footer class="bg-secondary text-white pt-20 pb-10">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-4 gap-12 mb-16">
+          <div class="col-span-1 md:col-span-1 -mt-6">
+            <img
+              alt="Echo Spark Footer Logo"
+              src="./logo.png"
+              class="block h-20 md:h-24 w-auto max-w-[180px] object-contain mb-0"
+            />
+            <p class="text-gray-400 text-sm leading-relaxed mb-6">
+              Thấu hiểu để kết nối - Kết nối để kiến tạo tương lai. Hệ sinh thái
+              giáo dục hàng đầu cho trẻ đặc biệt.
+            </p>
+            <div class="flex gap-4">
+              <a
+                class="w-8 h-8 flex items-center justify-center rounded-full bg-white/5 hover:bg-primary transition-colors"
+                href="#"
+                >FB</a
+              >
+              <a
+                class="w-8 h-8 flex items-center justify-center rounded-full bg-white/5 hover:bg-primary transition-colors"
+                href="#"
+                >YT</a
+              >
+              <a
+                class="w-8 h-8 flex items-center justify-center rounded-full bg-white/5 hover:bg-primary transition-colors"
+                href="#"
+                >IN</a
+              >
+            </div>
+          </div>
+          <div>
+            <h6
+              class="font-bold mb-6 text-white uppercase tracking-wider text-sm"
+            >
+              Sản phẩm
+            </h6>
+            <ul class="space-y-4 text-gray-400 text-sm">
+              <li>
+                <a class="hover:text-primary" href="#">Echo Family App</a>
+              </li>
+              <li>
+                <a class="hover:text-primary" href="#">Echo Pro Dashboard</a>
+              </li>
+              <li><a class="hover:text-primary" href="#">AI Mentor 24/7</a></li>
+              <li><a class="hover:text-primary" href="#">Hệ thống IEP</a></li>
+            </ul>
+          </div>
+          <div>
+            <h6
+              class="font-bold mb-6 text-white uppercase tracking-wider text-sm"
+            >
+              Công ty
+            </h6>
+            <ul class="space-y-4 text-gray-400 text-sm">
+              <li><a class="hover:text-primary" href="#">Về chúng tôi</a></li>
+              <li>
+                <a class="hover:text-primary" href="#">Đội ngũ chuyên gia</a>
+              </li>
+              <li><a class="hover:text-primary" href="#">Dự án xã hội</a></li>
+              <li><a class="hover:text-primary" href="#">Tuyển dụng</a></li>
+            </ul>
+          </div>
+          <div>
+            <h6
+              class="font-bold mb-6 text-white uppercase tracking-wider text-sm"
+            >
+              Liên hệ
+            </h6>
+            <ul class="space-y-4 text-gray-400 text-sm">
+              <li class="flex items-center gap-2">
+                <span>📍</span> Tầng 5, Tòa nhà Innovation, Hà Nội
+              </li>
+              <li class="flex items-center gap-2"><span>📞</span> 1900 6789</li>
+              <li class="flex items-center gap-2">
+                <span>✉️</span> hello@echospark.edu.vn
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500"
+        >
+          <p>© 2024 Echo Spark EdTech. All rights reserved.</p>
+          <div class="flex gap-6 mt-4 md:mt-0">
+            <a class="hover:text-primary" href="#">Chính sách bảo mật</a>
+            <a class="hover:text-primary" href="#">Điều khoản dịch vụ</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- END: Footer -->
+    <!-- BEGIN: Scripts -->
+    <script data-purpose="tab-switcher">
+      function switchTab(tabName) {
+        // Get all tab contents and buttons
+        const familyContent = document.getElementById("content-family");
+        const proContent = document.getElementById("content-pro");
+        const familyBtn = document.getElementById("tab-btn-family");
+        const proBtn = document.getElementById("tab-btn-pro");
+
+        if (tabName === "family") {
+          // Show family content
+          familyContent.classList.remove("hidden");
+          proContent.classList.add("hidden");
+
+          // Update button styles
+          familyBtn.classList.add("tab-active");
+          familyBtn.classList.remove("text-gray-500");
+          proBtn.classList.remove("tab-active");
+          proBtn.classList.add("text-gray-500");
+        } else {
+          // Show pro content
+          proContent.classList.remove("hidden");
+          familyContent.classList.add("hidden");
+
+          // Update button styles
+          proBtn.classList.add("tab-active");
+          proBtn.classList.remove("text-gray-500");
+          familyBtn.classList.remove("tab-active");
+          familyBtn.classList.add("text-gray-500");
+        }
+      }
+    </script>
+    <!-- END: Scripts -->
+  </body>
+</html>
