@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Echo Spark - Đội ngũ Chuyên gia</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1fa8a8",
+              "background-light": "#f6f8f8",
+              "background-dark": "#122020",
+              "surface-light": "#ffffff",
+              "surface-dark": "#1a2c2c",
+              "text-main": "#0f1a1a",
+              "text-sub": "#539393",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-background-light dark:bg-background-dark font-display text-text-main antialiased min-h-screen flex flex-col"
+  >
+    <header
+      class="sticky top-0 z-50 w-full border-b border-[#e8f2f2] bg-surface-light/95 backdrop-blur-sm dark:bg-surface-dark/95 dark:border-[#2a3c3c]"
+    >
+      <div
+        class="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 lg:px-8"
+      >
+        <div class="flex items-center">
+          <a href="#" class="block h-12 w-44 overflow-hidden">
+            <img
+              src="./logo.png"
+              alt="Echo Spark"
+              class="h-full w-full object-contain object-left scale-[2.6] origin-left"
+            />
+          </a>
+        </div>
+        <nav class="hidden md:flex items-center gap-8">
+          <a
+            class="text-sm font-medium text-text-main hover:text-primary dark:text-gray-200 dark:hover:text-primary transition-colors"
+            href="#"
+            >Trang chủ</a
+          >
+          <a
+            class="text-sm font-medium text-text-main hover:text-primary dark:text-gray-200 dark:hover:text-primary transition-colors"
+            href="#"
+            >Phương pháp</a
+          >
+          <a class="text-sm font-medium text-primary dark:text-primary" href="#"
+            >Đội ngũ</a
+          >
+          <a
+            class="text-sm font-medium text-text-main hover:text-primary dark:text-gray-200 dark:hover:text-primary transition-colors"
+            href="#"
+            >Nghiên cứu</a
+          >
+          <a
+            class="text-sm font-medium text-text-main hover:text-primary dark:text-gray-200 dark:hover:text-primary transition-colors"
+            href="#"
+            >Liên hệ</a
+          >
+        </nav>
+        <div class="flex items-center gap-4">
+          <button
+            class="hidden md:flex h-9 items-center justify-center rounded-lg border border-[#e8f2f2] bg-transparent px-4 text-sm font-medium text-text-main hover:bg-gray-50 dark:border-[#2a3c3c] dark:text-white dark:hover:bg-[#2a3c3c]/50 transition-colors"
+          >
+            Đăng nhập
+          </button>
+          <button
+            class="flex h-9 items-center justify-center rounded-lg bg-primary px-4 text-sm font-bold text-white shadow-sm hover:bg-primary/90 transition-colors"
+          >
+            Bắt đầu ngay
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="flex-1">
+      <div class="relative overflow-hidden pt-16 pb-12 lg:pt-24 lg:pb-20">
+        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+          <div class="max-w-2xl">
+            <h1
+              class="text-4xl font-black tracking-tight text-text-main sm:text-6xl dark:text-white mb-6"
+            >
+              Chuyên môn &amp;<br /><span class="text-primary"
+                >Đội ngũ Học thuật</span
+              >
+            </h1>
+            <p class="text-lg leading-8 text-text-sub dark:text-gray-400">
+              Được dẫn dắt bởi các nhà tâm lý học lâm sàng và chuyên gia giáo
+              dục đặc biệt tận tâm với việc học tập dựa trên bằng chứng. Chúng
+              tôi thu hẹp khoảng cách giữa AI tiên tiến và phương pháp sư phạm
+              lấy con người làm trung tâm.
+            </p>
+          </div>
+        </div>
+      </div>
+      <div
+        class="py-12 bg-white dark:bg-surface-dark border-y border-[#e8f2f2] dark:border-[#2a3c3c]"
+      >
+        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+          <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
+            <div
+              class="group relative flex flex-col gap-4 rounded-2xl border border-[#e8f2f2] bg-background-light p-6 hover:border-primary/30 transition-all dark:bg-background-dark dark:border-[#2a3c3c]"
+            >
+              <div
+                class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors"
+              >
+                <span class="material-symbols-outlined text-[28px]"
+                  >menu_book</span
+                >
+              </div>
+              <div>
+                <h3
+                  class="text-lg font-bold text-text-main dark:text-white mb-2"
+                >
+                  Dựa trên bằng chứng
+                </h3>
+                <p
+                  class="text-sm text-text-sub dark:text-gray-400 leading-relaxed"
+                >
+                  Chương trình giảng dạy của chúng tôi dựa trên các nghiên cứu
+                  tâm lý lâm sàng mới nhất và các phương pháp giáo dục đặc biệt
+                  đã được chứng minh, đảm bảo mọi tính năng đều phục vụ mục đích
+                  phát triển.
+                </p>
+              </div>
+            </div>
+            <div
+              class="group relative flex flex-col gap-4 rounded-2xl border border-[#e8f2f2] bg-background-light p-6 hover:border-primary/30 transition-all dark:bg-background-dark dark:border-[#2a3c3c]"
+            >
+              <div
+                class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors"
+              >
+                <span class="material-symbols-outlined text-[28px]">bolt</span>
+              </div>
+              <div>
+                <h3
+                  class="text-lg font-bold text-text-main dark:text-white mb-2"
+                >
+                  Hiệu quả
+                </h3>
+                <p
+                  class="text-sm text-text-sub dark:text-gray-400 leading-relaxed"
+                >
+                  Quy trình làm việc được tối ưu hóa nhờ các công cụ AI chuyên
+                  dụng giúp xử lý các công việc hành chính, cho phép các nhà
+                  giáo dục tập trung hoàn toàn vào tương tác và sự phát triển
+                  của học sinh.
+                </p>
+              </div>
+            </div>
+            <div
+              class="group relative flex flex-col gap-4 rounded-2xl border border-[#e8f2f2] bg-background-light p-6 hover:border-primary/30 transition-all dark:bg-background-dark dark:border-[#2a3c3c]"
+            >
+              <div
+                class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors"
+              >
+                <span class="material-symbols-outlined text-[28px]">hub</span>
+              </div>
+              <div>
+                <h3
+                  class="text-lg font-bold text-text-main dark:text-white mb-2"
+                >
+                  Kết nối liền mạch
+                </h3>
+                <p
+                  class="text-sm text-text-sub dark:text-gray-400 leading-relaxed"
+                >
+                  Một hệ sinh thái thống nhất kết nối các nhà giáo dục, nhà trị
+                  liệu và gia đình, tạo ra một vòng phản hồi minh bạch bao quanh
+                  người học với sự hỗ trợ nhất quán.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="py-24">
+        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+          <div
+            class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6"
+          >
+            <div>
+              <h2
+                class="text-3xl font-bold tracking-tight text-text-main sm:text-4xl dark:text-white mb-4"
+              >
+                Gặp gỡ Chuyên gia
+              </h2>
+              <p class="text-text-sub dark:text-gray-400 max-w-xl">
+                Đội ngũ đa dạng của chúng tôi bao gồm các Tiến sĩ và chuyên gia
+                thực hành với hàng chục năm kinh nghiệm trong khoa học nhận
+                thức, liệu pháp hành vi và công nghệ giáo dục.
+              </p>
+            </div>
+            <button
+              class="flex items-center gap-2 text-sm font-bold text-primary hover:text-primary/80 transition-colors"
+            >
+              Xem tất cả ấn phẩm
+              <span class="material-symbols-outlined text-[16px]"
+                >arrow_forward</span
+              >
+            </button>
+          </div>
+          <div
+            class="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4"
+          >
+            <div class="group flex flex-col">
+              <div
+                class="relative mb-4 overflow-hidden rounded-2xl bg-gray-100 aspect-[4/5]"
+                data-alt="Portrait of a female professional with glasses smiling in a bright office environment"
+              >
+                <div
+                  class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                  style="
+                    background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAZa0XAgtzmeMl2G2FbzFk151AY4oD42UzjUqzKEulp4U0Zuf6rzwSnB1IbjLryfYXtNDczvVNmB_1C4NOS17F2Tuq145JRQ1Ihr7EfnDQDQJrcethV21FNWBKJ7FrD9iA62g8vBj0rGBNR5OucFWVEOjnTiX2WVb1bYvx8buxcBmkA-VwZfNbUiU5hHN6fcv2i6RzmwE1pYwi2c3B-KqihPNrC_FJnQnyeVtb6vDB9XabRtH4aA06haeTbxJq5nE-fcsohkkq1lXw&quot;);
+                  "
+                ></div>
+                <div class="absolute bottom-3 left-3 right-3">
+                  <div
+                    class="bg-white/95 backdrop-blur-sm p-3 rounded-xl shadow-sm dark:bg-surface-dark/95"
+                  >
+                    <div class="flex items-center gap-2 mb-1">
+                      <span
+                        class="material-symbols-outlined text-primary text-[16px]"
+                        >psychology_alt</span
+                      >
+                      <span
+                        class="text-xs font-bold uppercase tracking-wider text-primary"
+                        >Trưởng nhóm</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <h3 class="text-lg font-bold text-text-main dark:text-white">
+                TS. Sarah Chen
+              </h3>
+              <p class="text-sm font-medium text-primary mb-2">
+                Trưởng nhóm Tâm lý Lâm sàng
+              </p>
+              <p class="text-sm text-text-sub dark:text-gray-400 line-clamp-2">
+                Chuyên về các can thiệp nhận thức hành vi cho sự phát triển của
+                trẻ nhỏ.
+              </p>
+              <div class="mt-4 flex gap-3">
+                <a
+                  class="text-text-sub hover:text-primary transition-colors"
+                  href="#"
+                  ><span class="material-symbols-outlined text-[20px]"
+                    >description</span
+                  ></a
+                >
+                <a
+                  class="text-text-sub hover:text-primary transition-colors"
+                  href="#"
+                  ><span class="material-symbols-outlined text-[20px]"
+                    >mail</span
+                  ></a
+                >
+              </div>
+            </div>
+            <div class="group flex flex-col">
+              <div
+                class="relative mb-4 overflow-hidden rounded-2xl bg-gray-100 aspect-[4/5]"
+                data-alt="Portrait of a male professor standing in a library setting"
+              >
+                <div
+                  class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                  style="
+                    background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuBzLyugSxN8BThZy4ULGk55z8jv2mEJkPcTttCDK87g0MRjaXfwGPy5s8zo6VPmg_DeN8-bOoqrHPqwcXUXcCEwYoYJzS3jdhSqaNhhttnzd49SBJRpEJEDZWqzHNYwwF1zYT_KwRixH93VKxi_dBRisXj5951JZr41WYeXFOHsD2jtpWG_CvWd7JCSwWd-qMHUKj2UQ1aowInS7eQ-V4IS8PtUF5dwKagd-9VrBmsnzcQptHOG3rqbXHVDZ-q03sSdUZYkwDpEdF4&quot;);
+                  "
+                ></div>
+                <div class="absolute bottom-3 left-3 right-3">
+                  <div
+                    class="bg-white/95 backdrop-blur-sm p-3 rounded-xl shadow-sm dark:bg-surface-dark/95"
+                  >
+                    <div class="flex items-center gap-2 mb-1">
+                      <span
+                        class="material-symbols-outlined text-primary text-[16px]"
+                        >school</span
+                      >
+                      <span
+                        class="text-xs font-bold uppercase tracking-wider text-primary"
+                        >Cố vấn</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <h3 class="text-lg font-bold text-text-main dark:text-white">
+                PGS.TS. Mark Davis
+              </h3>
+              <p class="text-sm font-medium text-primary mb-2">
+                Cố vấn Giáo dục Đặc biệt
+              </p>
+              <p class="text-sm text-text-sub dark:text-gray-400 line-clamp-2">
+                Tập trung vào thiết kế chương trình giảng dạy hòa nhập và công
+                nghệ hỗ trợ cho K-12.
+              </p>
+              <div class="mt-4 flex gap-3">
+                <a
+                  class="text-text-sub hover:text-primary transition-colors"
+                  href="#"
+                  ><span class="material-symbols-outlined text-[20px]"
+                    >description</span
+                  ></a
+                >
+                <a
+                  class="text-text-sub hover:text-primary transition-colors"
+                  href="#"
+                  ><span class="material-symbols-outlined text-[20px]"
+                    >mail</span
+                  ></a
+                >
+              </div>
+            </div>
+            <div class="group flex flex-col">
+              <div
+                class="relative mb-4 overflow-hidden rounded-2xl bg-gray-100 aspect-[4/5]"
+                data-alt="Portrait of a female specialist looking at the camera with a friendly expression"
+              >
+                <div
+                  class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                  style="
+                    background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCrcelzymX5wSuzpFWJpXnQEqs3n0erVbceKk1hvsMqOIH9oa-Go7cdGyNMIgaxSLnYCJcO2sTGFNax_T1O1b4v402Iu2UdYcs5Vq6-dRNigwDakIP6AJit1Dx4n8tav8ebDbHrnW7tBiMtGGixzsY0w4OQvbyAc0H1Wd5ti9IQvEmRnXM6qfqG0rcUGQOgSCQ9KJ1TxkVFSV-gn0mdi2TOCNEVqeWo-OFZ5VictnrHDC5Vh9V2MZBbU3DA_FHThmrgqOGIbgc7qEs&quot;);
+                  "
+                ></div>
+              </div>
+              <h3 class="text-lg font-bold text-text-main dark:text-white">
+                TS. Emily Thorne
+              </h3>
+              <p class="text-sm font-medium text-primary mb-2">
+                Chuyên gia Phát triển Trẻ em
+              </p>
+              <p class="text-sm text-text-sub dark:text-gray-400 line-clamp-2">
+                Chuyên gia về rối loạn phát triển thần kinh và các chiến lược
+                chăm sóc lấy gia đình làm trung tâm.
+              </p>
+              <div class="mt-4 flex gap-3">
+                <a
+                  class="text-text-sub hover:text-primary transition-colors"
+                  href="#"
+                  ><span class="material-symbols-outlined text-[20px]"
+                    >description</span
+                  ></a
+                >
+                <a
+                  class="text-text-sub hover:text-primary transition-colors"
+                  href="#"
+                  ><span class="material-symbols-outlined text-[20px]"
+                    >mail</span
+                  ></a
+                >
+              </div>
+            </div>
+            <div class="group flex flex-col">
+              <div
+                class="relative mb-4 overflow-hidden rounded-2xl bg-gray-100 aspect-[4/5]"
+                data-alt="Portrait of a male scientist in a modern lab coat context"
+              >
+                <div
+                  class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                  style="
+                    background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCvrRm8M6Y2QxAMe-kax6CLn3rLYPo3fvnHUMwnfk2yL58a8is_erRU5LJTw1mnOjeXn42RA56F6QMEL9JKOefWcw8RK83YjWaNw7Soylg-LkyO_acLjtwHFNe-AoA7FqbVVU0jiwUWwqfKb9U98hClo7r4FUuRGowRaum_8oIMl_kfvyDSQ_8z6_DVwy3pg3RdcguJSeyBJsfLao8RMnRZmKz7ibLoH9iBrFit9e6aXBewNZCC89lpn7cwnmqC-4S8vsFnO9h0SUs&quot;);
+                  "
+                ></div>
+              </div>
+              <h3 class="text-lg font-bold text-text-main dark:text-white">
+                TS. James Wilson
+              </h3>
+              <p class="text-sm font-medium text-primary mb-2">
+                AI &amp; Khoa học Học tập
+              </p>
+              <p class="text-sm text-text-sub dark:text-gray-400 line-clamp-2">
+                Tiên phong trong các thuật toán học tập thích ứng phản hồi với
+                các tín hiệu cảm xúc của học sinh.
+              </p>
+              <div class="mt-4 flex gap-3">
+                <a
+                  class="text-text-sub hover:text-primary transition-colors"
+                  href="#"
+                  ><span class="material-symbols-outlined text-[20px]"
+                    >description</span
+                  ></a
+                >
+                <a
+                  class="text-text-sub hover:text-primary transition-colors"
+                  href="#"
+                  ><span class="material-symbols-outlined text-[20px]"
+                    >mail</span
+                  ></a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="bg-background-light dark:bg-background-dark py-16 border-t border-[#e8f2f2] dark:border-[#2a3c3c]"
+      >
+        <div class="mx-auto max-w-7xl px-6 lg:px-8">
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="flex flex-col gap-2 border-l-4 border-primary pl-4">
+              <span class="text-4xl font-black text-text-main dark:text-white"
+                >50+</span
+              >
+              <span
+                class="text-sm font-medium text-text-sub uppercase tracking-wide"
+                >Bài báo Khoa học</span
+              >
+            </div>
+            <div class="flex flex-col gap-2 border-l-4 border-primary pl-4">
+              <span class="text-4xl font-black text-text-main dark:text-white"
+                >12</span
+              >
+              <span
+                class="text-sm font-medium text-text-sub uppercase tracking-wide"
+                >Đối tác Đại học</span
+              >
+            </div>
+            <div class="flex flex-col gap-2 border-l-4 border-primary pl-4">
+              <span class="text-4xl font-black text-text-main dark:text-white"
+                >15k+</span
+              >
+              <span
+                class="text-sm font-medium text-text-sub uppercase tracking-wide"
+                >Học sinh được Hỗ trợ</span
+              >
+            </div>
+            <div class="flex flex-col gap-2 border-l-4 border-primary pl-4">
+              <span class="text-4xl font-black text-text-main dark:text-white"
+                >24/7</span
+              >
+              <span
+                class="text-sm font-medium text-text-sub uppercase tracking-wide"
+                >Giám sát Lâm sàng</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer
+      class="bg-white dark:bg-surface-dark border-t border-[#e8f2f2] dark:border-[#2a3c3c]"
+    >
+      <div
+        class="mx-auto max-w-7xl px-6 py-12 md:flex md:items-center md:justify-between lg:px-8"
+      >
+        <div class="flex justify-center space-x-6 md:order-2">
+          <a
+            class="text-text-sub hover:text-primary dark:text-gray-400"
+            href="#"
+          >
+            <span class="sr-only">Twitter</span>
+            <svg
+              aria-hidden="true"
+              class="h-6 w-6"
+              fill="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"
+              ></path>
+            </svg>
+          </a>
+          <a
+            class="text-text-sub hover:text-primary dark:text-gray-400"
+            href="#"
+          >
+            <span class="sr-only">LinkedIn</span>
+            <svg
+              aria-hidden="true"
+              class="h-6 w-6"
+              fill="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                clip-rule="evenodd"
+                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                fill-rule="evenodd"
+              ></path>
+            </svg>
+          </a>
+        </div>
+        <div class="mt-8 md:order-1 md:mt-0">
+          <p
+            class="text-center text-xs leading-5 text-text-sub dark:text-gray-400"
+          >
+            © 2024 Echo Spark, Inc. Bảo lưu mọi quyền.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
